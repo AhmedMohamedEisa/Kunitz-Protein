@@ -1,0 +1,46 @@
+output dir: mTM_result
+
+ ***************************************************************
+ *                 mTM-align (Version 20180725)                *
+ * An algorithm for multiple protein structure alignment (MSTA)*
+ * Reference: Dong, et al, Bioinformatics, 34: 1719-1725 (2018)*
+ * Please email your comments to: yangjy@nankai.edu.cn         *
+ ***************************************************************
+
+
+------------- Summary of your input -------------
+Input 13 structures: 1AALA.pdb, 1AAPA.pdb, 1G6XA.pdb, 1KNTA.pdb, 1YLDB.pdb, 2ZJXA.pdb, 3BTQI.pdb, 3TGII.pdb, 3WNYA.pdb, 4ISLB.pdb, 4U32X.pdb, 5JB6A.pdb, 8PTIA.pdb
+Average length: 56.5385
+
+
+------------- Summary of the MSTA  -------------
+Lcore: 45
+ccRMSD: 0.660513
+ccTM-score: 0.762775
+Lali: 54.1795
+RMSD: 0.753564
+TM-score: 0.907966
+
+
+------------- MSTA  -------------
+1AALA.pdb	R--PDF-CLEPPYTGPCKARIIRYFYNAKAGLVQTFV-YGGCRA-KRNNFKSAEDAMRTCGG-A-
+1AAPA.pdb	-V-REV-CSEQAETGPCRAMISRWYFDVTEGKCAPFF-YGGCGG-NRNNFDTEEYCMAVCG----
+1G6XA.pdb	R--PDF-CLEPPYAGACRARIIRYFYNAKAGLCQTFV-YGGCRA-KRNNFKSAEDCLRTCGG-A-
+1KNTA.pdb	---TDI-CKLPKDEGTCRDFILKWYYDPNTKSCARFW-YGGCGG-NENKFGSQKECEKVCA----
+1YLDB.pdb	R--PDF--LEPPYTGPCKARIIRYFYNAPDGL-QTFV-YGGCRA-KRNNFKSAED-MRT-G----
+2ZJXA.pdb	R--PDF-CLEPPYTGPGKARIIRYFYNAKAGLAQTFV-YGGARA-KRNNFKSAEDALRTCGGA--
+3BTQI.pdb	----DF-CLEPPYTGPCQARIIRYFYNAKAGLCQTFV-YGGCRA-KRNNFKSAEDCLRTCGGA--
+3TGII.pdb	R--PDF-CLEPPYTGPCKARIIRYFYNAKAGLCQTFV-YGGCRA-KRNNFKSAEDCMRTCG----
+3WNYA.pdb	R--PAF-CLEPPYAGPGKARIIRYFYNAKAGAAQAFV-YGGVRA-KRNNFASAADALAACA----
+4ISLB.pdb	--QTEDYCLASNKVGRCRGSFPRWYYDPTEQICKSFV-YGGCLG-NKNNYLREEECILACRGV-Q
+4U32X.pdb	----HDFCLVSKVVGRCRASMPRWWYNVTDGSCQLFV-YGGCDG-NSNNYLTKEECLKKC-----
+5JB6A.pdb	R--PAF-CLEAPYAGPGAAAIIRYFYNAAAGAAQAFV-YGGVAA-KRNNFASAADALAACAA-A-
+8PTIA.pdb	R--PDF-CLEPPYTGPCKARIIRYFYNAKAGLCQTFVGG-GC-RAKRNNFKSAEDCMRTCGGA--
+
+The alignment in fasta format: result.fasta
+The superimposed structures in PDB format:  result.pdb
+The superimposed structures in common core region in PDB format:  cc.pdb
+The pairwise TM-score:  pairwise_TMscore.txt
+The pairwise RMSD:  pairwise_rmsd.txt
+The distance matrix: infile
+The pairwise superimposed structures: *_pair.pdb
