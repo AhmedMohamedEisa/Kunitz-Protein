@@ -1,0 +1,13 @@
+../data/1AALA.pdb
+../data/1AAPA.pdb
+../data/1G6XA.pdb
+../data/1KNTA.pdb
+../data/1YLDB.pdb
+../data/2ZJXA.pdb
+../data/3BTQI.pdb
+../data/3TGII.pdb
+../data/3WNYA.pdb
+../data/4ISLB.pdb
+../data/4U32X.pdb
+../data/5JB6A.pdb
+../data/8PTIA.pdb
